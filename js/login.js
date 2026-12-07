@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
     bouton.textContent = "Vérification…";
 
     // Mot de passe demandé dans l'énoncé du TP.
-    if (password === "javascript2026") {
+    if (password === "zakaria") {
       sessionStorage.setItem("utilisateur", username);
       window.location.href = "todo.html";
     } else {
